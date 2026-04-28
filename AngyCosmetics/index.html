@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Angy Cosmetics | Natural Beauty</title>
+  <meta name="description" content="Angy Cosmetics highlights your beauty in a natural and simple way, with quality products and elegant finishes for everyday wear or special moments." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <img src="assets/images/logo.jpg" alt="Angy Cosmetics logo" class="logo" />
+      <div>
+        <p class="brand-name">Angy Cosmetics</p>
+        <p class="brand-tag">Natural, elegant, and uniquely you.</p>
+      </div>
+    </div>
+    <a href="#contact" class="btn btn-outline">Contact</a>
+  </header>
+
+  <main>
+    <section class="hero section">
+      <div class="hero-content">
+        <p class="eyebrow">Beauty with identity</p>
+        <h1>Makeup that enhances your natural beauty.</h1>
+        <p>
+          We offer products and services that adapt to your style, whether it is for everyday wear or a special occasion.
+          At Angy Cosmetics, makeup is your way to express who you are — naturally.
+        </p>
+        <a href="#products" class="btn">Explore collection</a>
+      </div>
+
+      <div class="hero-video-wrap">
+        <!-- VIDEO 1: Place your main showcase video here -->
+        <video class="hero-video" controls preload="metadata" poster="assets/images/product-1.jpg">
+          <source src="assets/videos/video-1.mp4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
+      </div>
+    </section>
+
+    <section id="products" class="section">
+      <div class="section-title-row">
+        <h2>Featured products</h2>
+        <p>Soft textures, glossy finishes, and elegant details.</p>
+      </div>
+      <div class="gallery-grid">
+        <article class="card">
+          <img src="assets/images/product-1.jpg" alt="Lip product with velvet package" />
+          <div class="card-body">
+            <h3>Velvet Lip Tint</h3>
+            <p>Lightweight color that feels comfortable and looks polished.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="assets/images/product-2.jpg" alt="Four glossy oil lip products" />
+          <div class="card-body">
+            <h3>Glow Oil Collection</h3>
+            <p>Hydrating shine for a fresh look without heavy makeup.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="assets/images/product-3.jpg" alt="Colorful gloss products in three shades" />
+          <div class="card-body">
+            <h3>Everyday Gloss Trio</h3>
+            <p>Three versatile shades for natural beauty every day.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section split-layout">
+      <div>
+        <p class="eyebrow">Behind the look</p>
+        <h2>See texture, color, and real shine in motion.</h2>
+        <p>
+          This section is perfect for your second video: a close-up demonstration,
+          swatch, or application moment to build trust and show product quality.
+        </p>
+      </div>
+      <div>
+        <!-- VIDEO 2: Place your secondary demo/tutorial video here -->
+        <video class="demo-video" controls preload="metadata" poster="assets/images/product-2.jpg">
+          <source src="assets/videos/video-2.mp4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <h2>Ready for your next look?</h2>
+      <p>Send us a message and discover the right products for your style.</p>
+      <a class="btn" href="https://wa.me/00000000000" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
+      <p class="note">Replace the phone number with your real WhatsApp business number.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Angy Cosmetics. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
